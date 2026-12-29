@@ -14,8 +14,12 @@ document.addEventListener('DOMContentLoaded', async () => {
       window.__shouldPromptLanguage = false;
       return stored;
     }
-    window.__shouldPromptLanguage = true;
-    return 'ar';
+    // No popup on arrival: follow the browser, fall back to Arabic.
+    window.__shouldPromptLanguage = false;
+    const preferred = (navigator.languages || [navigator.language || ''])
+      .map((l) => l.slice(0, 2).toLowerCase())
+      .find((l) => ['ar', 'fr', 'en'].includes(l));
+    return preferred || 'ar';
   }
 
   function applyTranslations(translations) {

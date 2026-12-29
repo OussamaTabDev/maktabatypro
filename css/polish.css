@@ -1,0 +1,16 @@
+/* Section headings stand on their own */
+span[data-i18n$=".badge"]:has(+ h2),
+div:has(> [data-i18n$=".badge"]:only-child):has(+ h2) { display: none; }
+
+/* Letter spacing breaks joined Arabic script */
+html[dir="rtl"] :is(h1, h2, h3, p, a, button, span) { letter-spacing: 0; }
+
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+:focus-visible { outline: 2px solid #ffa05c; outline-offset: 3px; }
+section[id] { scroll-margin-top: 6rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

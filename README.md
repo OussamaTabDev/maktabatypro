@@ -2,7 +2,7 @@
 
 Landing page for **MaktabatyPro** — the professional productivity suite for Moroccan professionals.
 
-Built with vanilla HTML, Tailwind CSS (CDN), and vanilla JavaScript.
+Built with vanilla HTML, precompiled Tailwind CSS (after changing classes, run `npx tailwindcss@3.4.17 -i css/tw.src.css -o css/tailwind.css --minify`; for docs.html see `tailwind.docs.config.js`), and vanilla JavaScript.
 
 ## Features
 

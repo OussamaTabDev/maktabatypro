@@ -10,39 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script src="https://unpkg.com/lucide@0.469.0"></script>
-<script>
-tailwind.config = {
-  darkMode: ['class'],
-  theme: {
-    extend: {
-      colors: {
-        background: '#0b0b12',
-        surface: '#10101a',
-        text: '#eef0f6',
-        accent: '#a78bfa',
-        'accent-light': '#c7b8ff',
-        secondary: '#7ec8ff',
-        muted: '#a7adba',
-        dim: '#7b8290',
-        primary: '#a78bfa',
-        'primary-foreground': '#ffffff',
-        foreground: '#eef0f6',
-        'card': '#12121c',
-        'card-foreground': '#f2f3f9',
-        'muted-foreground': '#a7adba',
-        'border': '#5a6170',
-        ring: '#a78bfa',
-      },
-      fontFamily: {
-        sans: ['Inter', 'sans-serif'],
-        display: ['Space Grotesk', 'sans-serif'],
-      },
-    }
-  }
-}
-</script>
+<script src="js/vendor/lucide.min.js"></script>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -200,6 +168,7 @@ tailwind.config = {
   .reveal { opacity: 0; transform: translateY(20px); transition: all 0.8s cubic-bezier(0.16,1,0.3,1); }
   .reveal.visible { opacity: 1; transform: translateY(0); }
 </style>
+<link rel="stylesheet" href="css/docs-tailwind.css">
 </head>
 <body class="font-sans antialiased">
 
