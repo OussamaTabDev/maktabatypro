@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   async function loadTranslations(lang) {
     try {
-      const res = await fetch(`lang/${lang}.json?v=20261011-pick`);
+      const res = await fetch(`lang/${lang}.json?v=20261229`);
       if (res.ok) return res.json();
     } catch (e) {}
     if (window.__langPack && window.__langPack[lang]) {
@@ -343,9 +343,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   const nav = document.getElementById('nav');
   window.addEventListener('scroll', () => {
     if (window.scrollY > 100) {
-      nav.style.background = 'rgba(5, 5, 5, 0.85)';
+      nav.style.background = 'rgba(11, 19, 34, 0.9)';
     } else {
-      nav.style.background = 'rgba(5, 5, 5, 0.7)';
+      nav.style.background = 'rgba(11, 19, 34, 0.7)';
     }
   });
 
@@ -375,7 +375,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   // ======================== SMOOTH SCROLL ========================
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
-      const target = document.querySelector(this.getAttribute('href'));
+      const href = this.getAttribute('href');
+      if (href === '#') { e.preventDefault(); return; }
+      const target = document.querySelector(href);
       if (target) {
         e.preventDefault();
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });

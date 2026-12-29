@@ -18,7 +18,7 @@ Built with vanilla HTML, Tailwind CSS (CDN), and vanilla JavaScript.
   - Hours-saved calculator (`#fx-calc`) in the "Time saved" section. It uses the site's own claim of about 1 minute per document and 20 working days a month; change those two numbers in `target()` if your claims change.
 - Board interactions (`js/ai-flow.js`): hover/focus/click a prompt rule to highlight where it was applied in the output (with match counts); click a template token to jump to its field in the demo; typing in the demo lights the matching token and sends a signal along the preview line; a live badge on the paper reports "ready to print" (driven by the `demo:progress` event from demo.js).
 - First visit flow (js/ai-flow.js): nothing is chosen at first. The source node is empty, the demo sits behind a "waiting for a template" veil (`#fb-veil`) and a template-picker popup opens the first time the board or the demo scrolls into view. Choosing a card (or a tab, or the demo's own button) starts the animation, and the veil lifts when the template lands. The 3 tabs in the source node stay available to switch template at any time. Esc or "Not now" dismisses the popup; "Choose a template" buttons reopen it. Popup texts are the `ai.flow.pick.*` / `ai.flow.veil.*` keys in lang/*.json.
-- Section order: hero, AI + demo, time saved, who it is for, features, inside the app, toolbox (overview, archive, PDF), privacy (hidden), pricing, tutorials + docs, FAQ, CTA.
+- Section order: hero, AI + demo, time saved, who it is for, features, inside the app, PDF toolbox, pricing, tutorials + docs, FAQ, CTA.
 - Responsive design
 - Count-up statistics animation
 - Purchase/license modal

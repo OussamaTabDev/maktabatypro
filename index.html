@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="MaktabatyPro">
 <meta property="og:title" content="Design templates once, generate documents in seconds — 100% offline">
 <meta property="og:description" content="Smart templates, auto-updating dates and calculations, PDF tools, and a local archive for your client documents. No cloud uploads, no internet required. Pay once, use forever. Made in Morocco.">
-<meta property="og:image" content="assets/main_image_ar.webp">
+<meta property="og:image" content="https://maktabatypro.ma/assets/main_image_ar.webp">
 <meta property="og:url" content="https://maktabatypro.ma/">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="fr_FR">
@@ -25,14 +25,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Design templates once, generate documents in seconds — 100% offline">
 <meta name="twitter:description" content="Smart templates, automatic calculations, PDF tools, and a searchable local archive. Your client data stays on your device. Made in Morocco.">
-<meta name="twitter:image" content="assets/main_image_ar.webp">
+<meta name="twitter:image" content="https://maktabatypro.ma/assets/main_image_ar.webp">
 
 <link rel="icon" href="assets/icon.webp">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/demo-theme.css">
-<link rel="stylesheet" href="css/ai-flow.css?v=20261011-pick">
-<link rel="stylesheet" href="css/site-fx.css?v=20261011-pick">
+<link rel="stylesheet" href="css/ai-flow.css?v=20261229">
+<link rel="stylesheet" href="css/site-fx.css?v=20261229">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -123,78 +123,15 @@ tailwind.config = {
     -webkit-mask-image: radial-gradient(circle at center, black 30%, transparent 70%);
   }
 
-  .reveal {
-    opacity: 0;
-    transform: translateY(30px);
-    filter: blur(4px);
-    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-  }
-  .reveal.visible {
-    opacity: 1;
-    transform: translateY(0);
-    filter: blur(0);
-  }
-  .reveal-delay-1 { transition-delay: 0.1s; }
-  .reveal-delay-2 { transition-delay: 0.2s; }
-  .reveal-delay-3 { transition-delay: 0.3s; }
-  .reveal-delay-4 { transition-delay: 0.4s; }
-
   @keyframes float {
     0%, 100% { transform: translateY(0px); }
     50% { transform: translateY(-12px); }
-  }
-  @keyframes pulse-glow {
-    0%, 100% { opacity: 0.15; transform: scale(1); }
-    50% { opacity: 0.3; transform: scale(1.05); }
-  }
-  @keyframes count-up {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes shimmer {
-    0% { background-position: -200% center; }
-    100% { background-position: 200% center; }
-  }
-  .shimmer-line {
-    background: linear-gradient(90deg, rgba(255,255,255,0.03) 25%, rgba(255,255,255,0.08) 50%, rgba(255,255,255,0.03) 75%);
-    background-size: 200% 100%;
-    animation: shimmer 3s ease-in-out infinite;
-  }
-
-  .card-hover {
-    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-  }
-  .card-hover:hover {
-    transform: translateY(-4px);
-    border-color: rgba(255, 122, 26, 0.3);
-    box-shadow: 0 0 40px -10px rgba(255, 122, 26, 0.15);
   }
 
   .pricing-popular {
     border-color: rgba(255, 122, 26, 0.4);
     box-shadow: 0 0 60px -15px rgba(255, 122, 26, 0.2);
     position: relative;
-  }
-
-  .template-mockup {
-    background: #0d0d14;
-    border: 1px solid rgba(90,97,112,0.35);
-    border-radius: 12px;
-    overflow: hidden;
-  }
-  .mockup-field {
-    background: rgba(255,255,255,0.03);
-    border: 1px solid rgba(255,255,255,0.08);
-    border-radius: 6px;
-    padding: 8px 12px;
-    font-size: 13px;
-    color: #a1a1aa;
-    transition: all 0.4s ease;
-  }
-  .mockup-field.filled {
-    border-color: rgba(255, 122, 26, 0.3);
-    background: rgba(255, 122, 26, 0.05);
-    color: #ffffff;
   }
 
   .tool-icon-wrap {
@@ -206,9 +143,6 @@ tailwind.config = {
     justify-content: center;
     transition: all 0.3s ease;
   }
-
-  .old-step { opacity: 0.4; text-decoration: line-through; text-decoration-color: #ef4444; }
-  .new-step { color: #ffa05c; }
 
   /* Template selector buttons for the live demo */
   #dm-selector .dm-tpl-btn {
@@ -235,41 +169,6 @@ tailwind.config = {
     color: #ffffff;
     box-shadow: 0 0 24px -8px rgba(255,122,26,0.6);
   }
-  /* AI workflow pipeline cards */
-  .ai-pipe-card {
-    position: relative;
-    border-radius: 16px;
-    border: 1px solid rgba(255,255,255,0.1);
-    background: rgba(255,255,255,0.03);
-    padding: 24px;
-    transition: all 0.25s ease;
-  }
-  .ai-pipe-card:hover {
-    border-color: rgba(255,122,26,0.4);
-    background: rgba(255,255,255,0.05);
-  }
-  .ai-pipe-card .ai-pipe-step {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px; height: 36px;
-    border-radius: 999px;
-    background: rgba(255,122,26,0.15);
-    color: #ffd0a1;
-    font-weight: 600;
-    font-size: 14px;
-    margin-bottom: 14px;
-  }
-  .ai-pipe-card.active-step { border-color: rgba(255,122,26,0.5); background: rgba(255,122,26,0.06); }
-  .ai-flow-arrow {
-    flex: 0 0 auto;
-    align-self: center;
-    color: rgba(255,122,26,0.5);
-    font-size: 18px;
-    padding: 0 6px;
-  }
-  @media (max-width: 1023px) { .ai-flow-arrow { transform: rotate(90deg); padding: 6px 0; } }
-
   .nav-blur {
     backdrop-filter: blur(24px);
     -webkit-backdrop-filter: blur(24px);
@@ -357,22 +256,13 @@ tailwind.config = {
   .btn-primary{color:#1a0d00!important;font-weight:600}
   .btn-primary:hover{box-shadow:0 0 34px rgba(255,122,26,.5)}
   :focus-visible{outline:3px solid #ff7a1a;outline-offset:3px}
-  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none;filter:none}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <canvas id="fx-bg" class="fx-bg" aria-hidden="true"></canvas>
 <div id="fx-progress" class="fx-progress" aria-hidden="true"><i></i></div>
-<!-- <nav id="fx-rail" class="fx-rail" aria-label="Sections">
-  <a href="#ai" data-sec="ai"><i></i><span data-i18n="rail.try">Try it</span></a>
-  <a href="#speed" data-sec="speed"><i></i><span data-i18n="rail.speed">Time saved</span></a>
-  <a href="#use-cases" data-sec="use-cases"><i></i><span data-i18n="rail.who">Who it is for</span></a>
-  <a href="#features" data-sec="features"><i></i><span data-i18n="rail.features">Features</span></a>
-  <a href="#showcase" data-sec="showcase"><i></i><span data-i18n="rail.inside">Inside the app</span></a>
-  <a href="#pricing" data-sec="pricing"><i></i><span data-i18n="rail.pricing">Pricing</span></a>
-  <a href="#faq" data-sec="faq"><i></i><span data-i18n="rail.faq">FAQ</span></a>
-</nav> -->
 
 <!-- LANGUAGE PROMPT -->
 <div id="languagePrompt" class="fixed inset-0 z-[60] flex items-center justify-center px-4 invisible opacity-0 transition-all duration-300" role="dialog" aria-labelledby="languagePromptHeading">
@@ -398,7 +288,7 @@ tailwind.config = {
 <!-- NAV -->
 <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 nav-blur bg-background/70 border border-white/5 rounded-full px-5 py-2.5 flex items-center gap-6 w-[calc(100%-2rem)] sm:w-auto justify-between sm:justify-start" id="nav">
   <a href="#" class="font-display font-semibold text-sm tracking-tight flex items-center gap-2">
-    <span class="w-7 h-7 rounded-lg flex items-center justify-center"><img src="assets/icon.webp" alt="M" class="w-full h-full object-contain"></span>
+    <span class="w-7 h-7 rounded-lg flex items-center justify-center"><img src="assets/icon.webp" alt="" class="w-full h-full object-contain"></span>
     <span data-i18n="nav.brand">MaktabatyPro</span>
   </a>
   <div class="hidden md:flex items-center gap-5 whitespace-nowrap">
@@ -434,20 +324,18 @@ tailwind.config = {
 <!-- HERO -->
 <section class="relative flex flex-col px-6 pt-36 pb-0 overflow-hidden">
   <div class="absolute inset-0 grid-pattern"></div>
-  <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-accent/10 rounded-full blur-[120px] animate-[pulse-glow_6s_ease-in-out_infinite]"></div>
-  <div class="absolute bottom-1/3 right-1/4 w-[300px] h-[300px] bg-secondary/8 rounded-full blur-[100px] animate-[pulse-glow_8s_ease-in-out_infinite_1s]"></div>
 
   <div class="relative z-10 max-w-4xl mx-auto text-center">
-    <h1 class="reveal reveal-delay-1 font-display font-medium text-5xl sm:text-6xl md:text-7xl lg:text-7xl tracking-normal leading-[1.35] mb-8">
+    <h1 class="font-display font-medium text-5xl sm:text-6xl md:text-7xl lg:text-7xl tracking-normal leading-[1.35] mb-8">
       <span class="gradient-text-vertical" data-i18n="hero.title1">صمم قوالبك مرة واحدة</span><br>
       <span class="gradient-text" data-i18n="hero.title2">وأنجز وثائقك في ثوانٍ</span>
     </h1>
 
-    <p class="reveal reveal-delay-2 text-muted text-base sm:text-lg md:text-xl max-w-2xl mx-auto leading-relaxed mb-10 drop-shadow-xl" style="text-shadow: 0 4px 30px rgba(0,0,0,0.8), 0 2px 10px rgba(0,0,0,0.5);" data-i18n="hero.paragraph">
+    <p class="text-muted text-base sm:text-lg md:text-xl max-w-2xl mx-auto leading-relaxed mb-10 drop-shadow-xl" style="text-shadow: 0 4px 30px rgba(0,0,0,0.8), 0 2px 10px rgba(0,0,0,0.5);" data-i18n="hero.paragraph">
       مساحة عمل دون اتصال لبناء قوالب ذكية وأتمتة الحسابات وأرشفة وثائقك الإدارية محليًا. صُمم للكتاب العموميين والمهنيين الإداريين في المغرب.
     </p>
 
-    <div class="reveal reveal-delay-3 flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
       <a href="#" class="download-btn btn-primary text-sm font-medium px-8 py-4 rounded-full text-white flex items-center gap-2">
         <span data-i18n="hero.startFreeTrial">Start Free Trial</span>
         <i data-lucide="arrow-right" class="w-4 h-4"></i>
@@ -458,7 +346,7 @@ tailwind.config = {
       </a>
     </div>
 
-    <div class="reveal reveal-delay-4 inline-flex items-center gap-8 sm:gap-12 bg-white/5 border border-white/10 rounded-2xl px-8 sm:px-12 py-5 backdrop-blur-sm relative z-20">
+    <div class="inline-flex items-center gap-8 sm:gap-12 bg-white/5 border border-white/10 rounded-2xl px-8 sm:px-12 py-5 backdrop-blur-sm relative z-20">
       <div class="text-center">
         <div class="font-display text-2xl sm:text-3xl font-semibold stat-number" data-i18n="hero.stats.templates">500+</div>
         <div class="text-[11px] text-dim-blur uppercase tracking-wider mt-1" data-i18n="hero.stats.templatesLabel">Templates</div>
@@ -498,7 +386,7 @@ tailwind.config = {
 <section id="ai" class="fb-sec fb-sec-ai">
  <div class="fb-glow" aria-hidden="true"><i></i></div>
  <div class="fb-wrap">
-  <div class="reveal text-center mb-14"><span class="inline-block text-xs font-medium text-[#1a0d00] bg-accent rounded-full px-3 py-1" data-i18n="ai.badge"></span><h2 class="font-display font-medium text-3xl sm:text-5xl mt-4 mb-4" data-i18n="ai.heading"></h2><p class="text-muted max-w-2xl mx-auto" data-i18n="ai.sub"></p></div>
+  <div class="text-center mb-14"><span class="inline-block text-xs font-medium text-[#1a0d00] bg-accent rounded-full px-3 py-1" data-i18n="ai.badge"></span><h2 class="font-display font-medium text-3xl sm:text-5xl mt-4 mb-4" data-i18n="ai.heading"></h2><p class="text-muted max-w-2xl mx-auto" data-i18n="ai.sub"></p></div>
 
   <div class="fb-grid">
 
@@ -617,7 +505,7 @@ tailwind.config = {
   <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-accent/5 rounded-full blur-[150px]"></div>
 
   <div class="relative max-w-6xl mx-auto">
-    <div class="reveal text-center mb-6">
+    <div class="text-center mb-6">
       <p class="text-xs text-accent font-mono uppercase tracking-widest mb-4" data-i18n="features.badge">Core Feature</p>
       <h2 class="font-display font-medium text-3xl sm:text-4xl md:text-5xl tracking-tight mb-4" data-i18n="features.heading">
         Templates That Think For You
@@ -627,98 +515,7 @@ tailwind.config = {
       </p>
     </div>
 
-    <!-- Before / After -->
-    <div class="hidden reveal mb-20 mt-12">
-      <div class="rounded-2xl border border-slate-500/30 bg-slate-950/35 p-5 sm:p-7">
-        <div class="flex flex-col gap-4 border-b border-slate-500/20 pb-5 sm:flex-row sm:items-end sm:justify-between">
-          <div class="flex items-start gap-3">
-            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-slate-500/20 text-[11px] font-semibold text-slate-300">01</span>
-            <div>
-              <p class="mb-1 text-xs font-mono uppercase tracking-wider text-slate-300" data-i18n="features.old.label">الطريقة القديمة</p>
-              <h3 class="font-display text-xl font-semibold text-white sm:text-2xl" data-i18n="features.old.time">حوالي 10 دقائق</h3>
-            </div>
-          </div>
-          <span class="inline-flex items-center gap-2 self-start rounded-full border border-slate-400/25 bg-slate-500/10 px-3 py-1.5 text-xs font-medium text-slate-200 sm:self-auto"><i data-lucide="timer" class="h-3.5 w-3.5"></i><span data-i18n="features.old.result">النتيجة: حوالي 10 دقائق لكل وثيقة</span></span>
-        </div>
-        <div class="mt-5 grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
-          <div class="old-step flex min-h-[58px] items-center gap-3 rounded-xl border border-slate-400/18 bg-slate-950/25 px-3 py-2.5 text-sm text-slate-300"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-slate-500/18 text-[10px] font-semibold text-slate-200">01</span><i data-lucide="search" class="h-4 w-4 shrink-0 text-slate-300"></i><span data-i18n="features.old.step1">البحث عن القالب في المتصفح</span></div>
-          <div class="old-step flex min-h-[58px] items-center gap-3 rounded-xl border border-slate-400/18 bg-slate-950/25 px-3 py-2.5 text-sm text-slate-300"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-slate-500/18 text-[10px] font-semibold text-slate-200">02</span><i data-lucide="download" class="h-4 w-4 shrink-0 text-slate-300"></i><span data-i18n="features.old.step2">تنزيله بصيغة Word أو PDF</span></div>
-          <div class="old-step flex min-h-[58px] items-center gap-3 rounded-xl border border-slate-400/18 bg-slate-950/25 px-3 py-2.5 text-sm text-slate-300"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-slate-500/18 text-[10px] font-semibold text-slate-200">03</span><i data-lucide="pen-line" class="h-4 w-4 shrink-0 text-slate-300"></i><span data-i18n="features.old.step3">فتحه وملء كل حقل يدويًا</span></div>
-          <div class="old-step flex min-h-[58px] items-center gap-3 rounded-xl border border-slate-400/18 bg-slate-950/25 px-3 py-2.5 text-sm text-slate-300"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-slate-500/18 text-[10px] font-semibold text-slate-200">04</span><i data-lucide="calendar-clock" class="h-4 w-4 shrink-0 text-slate-300"></i><span data-i18n="features.old.step4">حساب التواريخ والأعمار والتفاصيل بنفسك</span></div>
-          <div class="old-step flex min-h-[58px] items-center gap-3 rounded-xl border border-slate-400/18 bg-slate-950/25 px-3 py-2.5 text-sm text-slate-300"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-slate-500/18 text-[10px] font-semibold text-slate-200">05</span><i data-lucide="hash" class="h-4 w-4 shrink-0 text-slate-300"></i><span data-i18n="features.old.step5">تحويل الأعداد إلى كلمات يدويًا</span></div>
-          <div class="old-step flex min-h-[58px] items-center gap-3 rounded-xl border border-slate-400/18 bg-slate-950/25 px-3 py-2.5 text-sm text-slate-300"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-slate-500/18 text-[10px] font-semibold text-slate-200">06</span><i data-lucide="globe-2" class="h-4 w-4 shrink-0 text-slate-300"></i><span data-i18n="features.old.step6">رفع الملف إلى أداة أخرى لتحويله إلى PDF</span></div>
-          <div class="old-step flex min-h-[58px] items-center gap-3 rounded-xl border border-slate-400/18 bg-slate-950/25 px-3 py-2.5 text-sm text-slate-300"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-slate-500/18 text-[10px] font-semibold text-slate-200">07</span><i data-lucide="refresh-cw" class="h-4 w-4 shrink-0 text-slate-300"></i><span data-i18n="features.old.step7">مراجعة، تعديل، إعادة الرفع… ثم تكرار العملية</span></div>
-        </div>
-      </div>
-
-      <div class="flex items-center gap-3 py-5" aria-hidden="true">
-        <div class="h-px flex-1 bg-gradient-to-r from-transparent via-white/15 to-white/5"></div>
-        <span class="inline-flex items-center gap-2 rounded-full border border-white/12 bg-[#10172A] px-3 py-2 text-[11px] font-medium text-muted"><i data-lucide="arrow-down" class="h-3.5 w-3.5 text-accent-light"></i><span data-i18n="features.transition.label">من 10 دقائق إلى دقيقة واحدة</span></span>
-        <div class="h-px flex-1 bg-gradient-to-l from-transparent via-white/15 to-white/5"></div>
-      </div>
-
-      <div class="rounded-2xl border border-accent/30 bg-accent/[0.07] p-5 sm:p-7">
-        <div class="flex flex-col gap-4 border-b border-accent/20 pb-5 sm:flex-row sm:items-end sm:justify-between">
-          <div class="flex items-start gap-3">
-            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-accent/20 text-[11px] font-semibold text-white">02</span>
-            <div>
-              <p class="mb-1 text-xs font-mono uppercase tracking-wider text-accent-light" data-i18n="features.new.label">مع MaktabatyPro</p>
-              <h3 class="font-display text-xl font-semibold text-white sm:text-2xl" data-i18n="features.new.time">حوالي دقيقة واحدة</h3>
-            </div>
-          </div>
-          <span class="inline-flex items-center gap-2 self-start rounded-full border border-accent/25 bg-accent/15 px-3 py-1.5 text-xs font-medium text-accent-light sm:self-auto"><i data-lucide="check" class="h-3.5 w-3.5"></i><span data-i18n="features.new.result">النتيجة: حوالي دقيقة واحدة</span></span>
-        </div>
-        <div class="mt-5 grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
-          <div class="new-step flex min-h-[58px] items-center gap-3 rounded-xl border border-accent/18 bg-white/[0.045] px-3 py-2.5 text-sm font-medium text-white"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-accent/20 text-[10px] font-semibold text-white">01</span><i data-lucide="folder-open" class="h-4 w-4 shrink-0 text-accent-light"></i><span data-i18n="features.new.step1">اختر القالب من مكتبتك</span></div>
-          <div class="new-step flex min-h-[58px] items-center gap-3 rounded-xl border border-accent/18 bg-white/[0.045] px-3 py-2.5 text-sm font-medium text-white"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-accent/20 text-[10px] font-semibold text-white">02</span><i data-lucide="pen-line" class="h-4 w-4 shrink-0 text-accent-light"></i><span data-i18n="features.new.step2">أدخل المعلومات مرة واحدة</span></div>
-          <div class="new-step flex min-h-[58px] items-center gap-3 rounded-xl border border-accent/18 bg-white/[0.045] px-3 py-2.5 text-sm font-medium text-white"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-accent/20 text-[10px] font-semibold text-white">03</span><i data-lucide="sparkles" class="h-4 w-4 shrink-0 text-accent-light"></i><span data-i18n="features.new.step3">التواريخ والحسابات تُنجز تلقائيًا</span></div>
-          <div class="new-step flex min-h-[58px] items-center gap-3 rounded-xl border border-accent/18 bg-white/[0.045] px-3 py-2.5 text-sm font-medium text-white"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-accent/20 text-[10px] font-semibold text-white">04</span><i data-lucide="git-branch" class="h-4 w-4 shrink-0 text-accent-light"></i><span data-i18n="features.new.step4">الحقول الشرطية تظهر وتختفي حسب البيانات</span></div>
-          <div class="new-step flex min-h-[58px] items-center gap-3 rounded-xl border border-accent/18 bg-white/[0.045] px-3 py-2.5 text-sm font-medium text-white"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-accent/20 text-[10px] font-semibold text-white">05</span><i data-lucide="eye" class="h-4 w-4 shrink-0 text-accent-light"></i><span data-i18n="features.new.step5">شاهد النتيجة مباشرة أثناء التعبئة</span></div>
-          <div class="new-step flex min-h-[58px] items-center gap-3 rounded-xl border border-accent/18 bg-white/[0.045] px-3 py-2.5 text-sm font-medium text-white"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-accent/20 text-[10px] font-semibold text-white">06</span><i data-lucide="file-output" class="h-4 w-4 shrink-0 text-accent-light"></i><span data-i18n="features.new.step6">صدّر الوثيقة إلى PDF فورًا — بدون إنترنت</span></div>
-        </div>
-        <div class="mt-5 border-t border-accent/20 pt-4">
-          <p class="text-sm leading-relaxed text-slate-200" data-i18n="features.new.summary">من البحث والنسخ والحساب والتحويل… إلى تعبئة واحدة وملف جاهز.</p>
-          <p class="mt-2 text-xs text-slate-300" data-i18n="features.new.tagline">MaktabatyPro. أنجز وثائقك في وقت أقل.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Template capabilities -->
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-      <div class="reveal reveal-delay-1 card-hover bg-surface/30 border border-white/5 rounded-xl p-6">
-        <i data-lucide="calendar-clock" class="w-5 h-5 text-accent-light mb-4"></i>
-        <h3 class="font-display text-sm font-medium mb-2" data-i18n="features.capability.smartVariables.title">Auto-updating Dates & Serial Numbers</h3>
-        <p class="text-xs text-muted leading-relaxed" data-i18n="features.capability.smartVariables.text">Today's date, the current year, and serial numbers — inserted and updated automatically. No manual entry needed.</p>
-      </div>
-      <div class="reveal reveal-delay-2 card-hover bg-surface/30 border border-white/5 rounded-xl p-6">
-        <i data-lucide="git-branch" class="w-5 h-5 text-accent-light mb-4"></i>
-        <h3 class="font-display text-sm font-medium mb-2" data-i18n="features.capability.conditionalFields.title">Conditional Fields</h3>
-        <p class="text-xs text-muted leading-relaxed" data-i18n="features.capability.conditionalFields.text">Show or hide sections based on what the user selects. If gender = female, show specific fields. No more irrelevant sections.</p>
-      </div>
-      <div class="reveal reveal-delay-3 card-hover bg-surface/30 border border-white/5 rounded-xl p-6">
-        <i data-lucide="users" class="w-5 h-5 text-accent-light mb-4"></i>
-        <h3 class="font-display text-sm font-medium mb-2" data-i18n="features.capability.loopFields.title">Dynamic Client Lists</h3>
-        <p class="text-xs text-muted leading-relaxed" data-i18n="features.capability.loopFields.text">Easily add rows for multiple family members, clients, or invoice items — add, remove, and reorder as needed.</p>
-      </div>
-      <div class="reveal reveal-delay-1 card-hover bg-surface/30 border border-white/5 rounded-xl p-6">
-        <i data-lucide="calculator" class="w-5 h-5 text-accent-light mb-4"></i>
-        <h3 class="font-display text-sm font-medium mb-2" data-i18n="features.capability.mathExpressions.title">Live Calculations</h3>
-        <p class="text-xs text-muted leading-relaxed" data-i18n="features.capability.mathExpressions.text">Automatically calculates age from birth dates, converts numbers to words, or sums amounts — live as you type.</p>
-      </div>
-      <div class="reveal reveal-delay-2 card-hover bg-surface/30 border border-white/5 rounded-xl p-6">
-        <i data-lucide="users" class="w-5 h-5 text-accent-light mb-4"></i>
-        <h3 class="font-display text-sm font-medium mb-2" data-i18n="features.capability.batchFill.title">Batch Fill</h3>
-        <p class="text-xs text-muted leading-relaxed" data-i18n="features.capability.batchFill.text">Fill one template with data for 50 people at once. Perfect for public writers processing documents in bulk.</p>
-      </div>
-      <div class="reveal reveal-delay-3 card-hover bg-surface/30 border border-white/5 rounded-xl p-6">
-        <i data-lucide="eye" class="w-5 h-5 text-accent-light mb-4"></i>
-        <h3 class="font-display text-sm font-medium mb-2" data-i18n="features.capability.livePreview.title">Live Preview</h3>
-        <p class="text-xs text-muted leading-relaxed" data-i18n="features.capability.livePreview.text">See the final document update in real-time as you fill each field. No surprises after export.</p>
-      </div>
-    </div>
-
-    
-    <div id="fx-calc" class="reveal fx-calc spot" aria-labelledby="fx-calc-h">
+    <div id="fx-calc" class="fx-calc spot" aria-labelledby="fx-calc-h">
       <div class="fx-calc-head">
         <h3 id="fx-calc-h" class="font-display text-xl sm:text-2xl font-medium" data-i18n="calc.title">How much time would you get back?</h3>
         <p class="text-sm text-muted" data-i18n="calc.sub">Drag the sliders to match your office. We do the maths.</p>
@@ -740,7 +537,7 @@ tailwind.config = {
       <p class="fx-calc-note" data-i18n="calc.note">Based on about 1 minute per document in MaktabatyPro and 20 working days a month. Your own pace may differ.</p>
     </div>
 
-    <div class="reveal text-center mt-12">
+    <div class="text-center mt-12">
       <p class="text-sm text-muted mt-4"><span data-i18n="features.more">And much more — signatures, amount-in-words, encrypted backup, and more. </span><a href="#" class="download-btn text-accent-light hover:text-white font-medium transition-colors" data-i18n="features.moreDownload">Download the app</a> <a href="docs.html" class="text-accent-light hover:text-white font-medium transition-colors" data-i18n="features.moreDocs">or read the docs</a></p>
     </div>
   </div>
@@ -750,53 +547,53 @@ tailwind.config = {
 <!-- USE CASES -->
 <section id="use-cases" class="relative px-6 py-24">
   <div class="max-w-6xl mx-auto">
-    <div class="reveal text-center mb-14">
+    <div class="text-center mb-14">
       <p class="text-xs text-accent font-mono uppercase tracking-widest mb-4" data-i18n="useCases.badge">Built for your workflow</p>
       <h2 class="font-display font-medium text-3xl sm:text-4xl md:text-5xl tracking-tight mb-4" data-i18n="useCases.heading">One workspace for the work you do every day</h2>
       <p class="text-muted text-base sm:text-lg max-w-3xl mx-auto leading-relaxed" data-i18n="useCases.subheading">MaktabatyPro helps people who prepare recurring documents, process private information, and need reliable PDF output without building a new workflow from scratch.</p>
     </div>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-      <div class="reveal reveal-delay-1 card-hover bg-surface/30 border border-white/5 rounded-2xl p-7">
+      <div class="bg-surface/30 border border-white/5 rounded-2xl p-7">
         <div class="w-11 h-11 rounded-xl bg-accent/10 flex items-center justify-center mb-5"><i data-lucide="landmark" class="w-5 h-5 text-accent-light"></i></div>
         <h3 class="font-display text-lg font-medium mb-3" data-i18n="useCases.card1.title">Administrative offices & communes</h3>
         <p class="text-sm text-muted leading-relaxed" data-i18n="useCases.card1.text">Prepare certificates, requests, declarations, and recurring forms with reusable templates, conditional fields, and clean print-ready output.</p>
       </div>
-      <div class="reveal reveal-delay-2 card-hover bg-surface/30 border border-white/5 rounded-2xl p-7">
+      <div class="bg-surface/30 border border-white/5 rounded-2xl p-7">
         <div class="w-11 h-11 rounded-xl bg-secondary/10 flex items-center justify-center mb-5"><i data-lucide="briefcase-business" class="w-5 h-5 text-secondary"></i></div>
         <h3 class="font-display text-lg font-medium mb-3" data-i18n="useCases.card2.title">Public writers & service desks</h3>
         <p class="text-sm text-muted leading-relaxed" data-i18n="useCases.card2.text">Fill the same document for many clients, keep names and IDs on the device, and use Arabic or French fields without repetitive retyping.</p>
       </div>
-      <div class="reveal reveal-delay-3 card-hover bg-surface/30 border border-white/5 rounded-2xl p-7">
+      <div class="bg-surface/30 border border-white/5 rounded-2xl p-7">
         <div class="w-11 h-11 rounded-xl bg-orange-500/10 flex items-center justify-center mb-5"><i data-lucide="scale" class="w-5 h-5 text-orange-400"></i></div>
         <h3 class="font-display text-lg font-medium mb-3" data-i18n="useCases.card3.title">Lawyers, notaries & legal work</h3>
         <p class="text-sm text-muted leading-relaxed" data-i18n="useCases.card3.text">Build structured mandates, contracts, notices, and client documents with required fields, dates, numbers, and controlled PDF exports.</p>
       </div>
-      <div class="reveal reveal-delay-1 card-hover bg-surface/30 border border-white/5 rounded-2xl p-7">
+      <div class="bg-surface/30 border border-white/5 rounded-2xl p-7">
         <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-5"><i data-lucide="graduation-cap" class="w-5 h-5 text-green-400"></i></div>
         <h3 class="font-display text-lg font-medium mb-3" data-i18n="useCases.card4.title">Associations & schools</h3>
         <p class="text-sm text-muted leading-relaxed" data-i18n="useCases.card4.text">Handle registrations, member lists, certificates, attendance records, and batch documents with loops, tables, and spreadsheet imports.</p>
       </div>
-      <div class="reveal reveal-delay-2 card-hover bg-surface/30 border border-white/5 rounded-2xl p-7">
+      <div class="bg-surface/30 border border-white/5 rounded-2xl p-7">
         <div class="w-11 h-11 rounded-xl bg-amber-500/10 flex items-center justify-center mb-5"><i data-lucide="calculator" class="w-5 h-5 text-amber-300"></i></div>
         <h3 class="font-display text-lg font-medium mb-3" data-i18n="useCases.card5.title">Small businesses & accountants</h3>
         <p class="text-sm text-muted leading-relaxed" data-i18n="useCases.card5.text">Reuse invoices, quotations, delivery documents, statements, and internal forms while keeping a searchable local PDF library.</p>
       </div>
-      <div class="reveal reveal-delay-3 card-hover bg-surface/30 border border-white/5 rounded-2xl p-7">
+      <div class="bg-surface/30 border border-white/5 rounded-2xl p-7">
         <div class="w-11 h-11 rounded-xl bg-orange-500/10 flex items-center justify-center mb-5"><i data-lucide="user-round" class="w-5 h-5 text-orange-300"></i></div>
         <h3 class="font-display text-lg font-medium mb-3" data-i18n="useCases.card6.title">Independent professionals</h3>
         <p class="text-sm text-muted leading-relaxed" data-i18n="useCases.card6.text">Work offline from a laptop or several office PCs, customize templates as your work changes, and export without monthly software fees.</p>
       </div>
     </div>
 
-    <p class="reveal text-center text-sm text-muted mt-10" data-i18n="useCases.footer">Different professions, same need: less retyping, fewer tools, and more control over sensitive documents.</p>
+    <p class="text-center text-sm text-muted mt-10" data-i18n="useCases.footer">Different professions, same need: less retyping, fewer tools, and more control over sensitive documents.</p>
   </div>
 </section>
 
 <!-- FEATURE GRID -->
 <section id="features" class="relative px-6 py-24"><div class="max-w-6xl mx-auto">
- <div class="reveal text-center mb-14"><span class="text-xs text-accent-light font-medium" data-i18n="feat.badge"></span><h2 class="font-display font-medium text-3xl sm:text-5xl mt-3 mb-4" data-i18n="feat.heading"></h2><p class="text-muted max-w-2xl mx-auto" data-i18n="feat.sub"></p></div>
- <div class="reveal grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+ <div class="text-center mb-14"><span class="text-xs text-accent-light font-medium" data-i18n="feat.badge"></span><h2 class="font-display font-medium text-3xl sm:text-5xl mt-3 mb-4" data-i18n="feat.heading"></h2><p class="text-muted max-w-2xl mx-auto" data-i18n="feat.sub"></p></div>
+ <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-6 hover:border-accent/50 hover:bg-white/[0.06] transition-colors lg:col-span-2"><i data-lucide="columns-2" class="w-7 h-7 mb-4 text-accent"></i><h3 class="font-display text-xl font-medium mb-2" data-i18n="feat.forms.t"></h3><p class="text-sm leading-relaxed text-muted" data-i18n="feat.forms.x"></p></div>
 <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-6 hover:border-accent/50 hover:bg-white/[0.06] transition-colors "><i data-lucide="calendar-clock" class="w-7 h-7 mb-4 text-accent"></i><h3 class="font-display text-xl font-medium mb-2" data-i18n="feat.dates.t"></h3><p class="text-sm leading-relaxed text-muted" data-i18n="feat.dates.x"></p></div>
 <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-6 hover:border-accent/50 hover:bg-white/[0.06] transition-colors "><i data-lucide="type" class="w-7 h-7 mb-4 text-accent"></i><h3 class="font-display text-xl font-medium mb-2" data-i18n="feat.tafqeet.t"></h3><p class="text-sm leading-relaxed text-muted" data-i18n="feat.tafqeet.x"></p></div>
@@ -814,103 +611,30 @@ tailwind.config = {
 <!-- WORKFLOW PROOF -->
 <section id="showcase" class="relative px-6 py-24 overflow-hidden">
   <div class="relative max-w-6xl mx-auto">
-    <div class="reveal text-center"><span class="text-xs text-accent-light font-medium" data-i18n="showcase.badge"></span><h2 class="font-display text-3xl sm:text-5xl font-medium mt-3 mb-4" data-i18n="showcase.heading"></h2><p class="text-muted max-w-xl mx-auto" data-i18n="showcase.sub"></p></div>
-    <div class="reveal flex flex-col lg:flex-row items-center gap-10 lg:gap-16 mt-20">
+    <div class="text-center"><span class="text-xs text-accent-light font-medium" data-i18n="showcase.badge"></span><h2 class="font-display text-3xl sm:text-5xl font-medium mt-3 mb-4" data-i18n="showcase.heading"></h2><p class="text-muted max-w-xl mx-auto" data-i18n="showcase.sub"></p></div>
+    <div class="flex flex-col lg:flex-row items-center gap-10 lg:gap-16 mt-20">
       <div class="lg:w-5/12"><h3 class="font-display text-2xl sm:text-3xl font-medium mb-4" data-i18n="showcase.editor.title"></h3><p class="text-muted mb-6" data-i18n="showcase.editor.text"></p><ul class="space-y-2 text-sm text-muted"><li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 mt-1.5 text-accent shrink-0"></i><span data-i18n="showcase.editor.b1"></span></li><li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 mt-1.5 text-accent shrink-0"></i><span data-i18n="showcase.editor.b2"></span></li><li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 mt-1.5 text-accent shrink-0"></i><span data-i18n="showcase.editor.b3"></span></li></ul></div>
       <div class="lg:w-7/12 w-full rounded-2xl border border-white/10 bg-surface overflow-hidden shadow-[0_30px_80px_-30px_rgba(255,122,26,.3)]"><img src="assets/editor_.webp" alt="" loading="lazy" class="w-full h-auto"></div>
     </div>
-    <div class="reveal flex flex-col lg:flex-row lg:flex-row-reverse items-center gap-10 lg:gap-16 mt-20">
+    <div class="flex flex-col lg:flex-row lg:flex-row-reverse items-center gap-10 lg:gap-16 mt-20">
       <div class="lg:w-5/12"><h3 class="font-display text-2xl sm:text-3xl font-medium mb-4" data-i18n="showcase.templates.title"></h3><p class="text-muted mb-6" data-i18n="showcase.templates.text"></p><ul class="space-y-2 text-sm text-muted"><li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 mt-1.5 text-accent shrink-0"></i><span data-i18n="showcase.templates.b1"></span></li><li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 mt-1.5 text-accent shrink-0"></i><span data-i18n="showcase.templates.b2"></span></li><li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 mt-1.5 text-accent shrink-0"></i><span data-i18n="showcase.templates.b3"></span></li></ul></div>
       <div class="lg:w-7/12 w-full rounded-2xl border border-white/10 bg-surface overflow-hidden shadow-[0_30px_80px_-30px_rgba(255,122,26,.3)]"><img src="assets/templates.webp" alt="" loading="lazy" class="w-full h-auto"></div>
     </div>
-    <div class="reveal flex flex-col lg:flex-row items-center gap-10 lg:gap-16 mt-20">
+    <div class="flex flex-col lg:flex-row items-center gap-10 lg:gap-16 mt-20">
       <div class="lg:w-5/12"><h3 class="font-display text-2xl sm:text-3xl font-medium mb-4" data-i18n="showcase.layout.title"></h3><p class="text-muted mb-6" data-i18n="showcase.layout.text"></p><ul class="space-y-2 text-sm text-muted"><li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 mt-1.5 text-accent shrink-0"></i><span data-i18n="showcase.layout.b1"></span></li><li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 mt-1.5 text-accent shrink-0"></i><span data-i18n="showcase.layout.b2"></span></li><li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 mt-1.5 text-accent shrink-0"></i><span data-i18n="showcase.layout.b3"></span></li></ul></div>
       <div class="lg:w-7/12 w-full rounded-2xl border border-white/10 bg-surface overflow-hidden shadow-[0_30px_80px_-30px_rgba(255,122,26,.3)]"><img src="assets/fill.webp" alt="" loading="lazy" class="w-full h-auto"></div>
     </div>
-    <div class="reveal flex flex-col lg:flex-row lg:flex-row-reverse items-center gap-10 lg:gap-16 mt-20">
+    <div class="flex flex-col lg:flex-row lg:flex-row-reverse items-center gap-10 lg:gap-16 mt-20">
       <div class="lg:w-5/12"><h3 class="font-display text-2xl sm:text-3xl font-medium mb-4" data-i18n="showcase.pdf.title"></h3><p class="text-muted mb-6" data-i18n="showcase.pdf.text"></p><ul class="space-y-2 text-sm text-muted"><li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 mt-1.5 text-accent shrink-0"></i><span data-i18n="showcase.pdf.b1"></span></li><li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 mt-1.5 text-accent shrink-0"></i><span data-i18n="showcase.pdf.b2"></span></li><li class="flex items-start gap-3"><i data-lucide="check" class="w-4 h-4 mt-1.5 text-accent shrink-0"></i><span data-i18n="showcase.pdf.b3"></span></li></ul></div>
       <div class="lg:w-7/12 w-full rounded-2xl border border-white/10 bg-surface overflow-hidden shadow-[0_30px_80px_-30px_rgba(255,122,26,.3)]"><img src="assets/pdf.webp" alt="" loading="lazy" class="w-full h-auto"></div>
     </div>
   </div>
 </section>
 
-<!-- MORE TOOLS -->
-<section class="relative px-6 py-24">
-  <div class="max-w-6xl mx-auto">
-    <div class="reveal text-center mb-14">
-      <p class="text-xs text-secondary font-mono uppercase tracking-widest mb-4" data-i18n="moreTools.badge">Extra Tools</p>
-      <h2 class="font-display font-medium text-3xl sm:text-4xl tracking-tight" data-i18n="moreTools.heading">
-        Everything you need to manage your documents in one place
-      </h2>
-    </div>
-
-    <div class="reveal grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-      <div class="card-hover bg-surface/30 border border-white/5 rounded-xl p-6 flex gap-4">
-        <div class="w-10 h-10 rounded-lg bg-orange-500/10 flex items-center justify-center flex-shrink-0">
-          <i data-lucide="folder-open" class="w-5 h-5 text-orange-400"></i>
-        </div>
-        <div>
-          <h3 class="font-display text-sm font-medium mb-1" data-i18n="moreTools.card1.title">Archive & PDF Library</h3>
-          <p class="text-xs text-muted leading-relaxed" data-i18n="moreTools.card1.text">Store, organize, and tag all your documents and PDFs in one safe place. Quick search, one-click re-printing, and full tracking of your work archive — without jumping between Windows folders.</p>
-        </div>
-      </div>
-      <div class="card-hover bg-surface/30 border border-white/5 rounded-xl p-6 flex gap-4">
-        <div class="w-10 h-10 rounded-lg bg-amber-500/10 flex items-center justify-center flex-shrink-0">
-          <i data-lucide="type" class="w-5 h-5 text-amber-400"></i>
-        </div>
-        <div>
-          <h3 class="font-display text-sm font-medium mb-1" data-i18n="moreTools.card4.title">Advanced Text Editor</h3>
-          <p class="text-xs text-muted leading-relaxed" data-i18n="moreTools.card4.text">Edit letters, correspondence, and administrative documents freely inside the app. Direct export to PDF and Word (DOCX) in a clean, print-ready format.</p>
-        </div>
-      </div>
-      <div class="card-hover bg-surface/30 border border-white/5 rounded-xl p-6 flex gap-4">
-        <div class="w-10 h-10 rounded-lg bg-amber-500/10 flex items-center justify-center flex-shrink-0">
-          <i data-lucide="file-down" class="w-5 h-5 text-amber-400"></i>
-        </div>
-        <div>
-          <h3 class="font-display text-sm font-medium mb-1" data-i18n="moreTools.card5.title">Full PDF Toolbox</h3>
-          <p class="text-xs text-muted leading-relaxed" data-i18n="moreTools.card5.text">More than 30 tools to process PDFs fully offline: merge, split, compress for government portal upload limits, convert images, and protect files — fast, never uploading documents online.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- LOCAL ARCHIVE -->
-<section class="relative px-6 py-24 overflow-hidden">
-  <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[420px] bg-green-500/5 rounded-full blur-[140px]"></div>
-  <div class="relative max-w-6xl mx-auto">
-    <div class="reveal text-center mb-14">
-      <p class="text-xs text-green-400 font-mono uppercase tracking-widest mb-4" data-i18n="localArchive.badge">Local Archive</p>
-      <h2 class="font-display font-medium text-3xl sm:text-4xl md:text-5xl tracking-tight mb-4" data-i18n="localArchive.heading">Every past document, one search away</h2>
-      <p class="text-muted text-base sm:text-lg max-w-3xl mx-auto leading-relaxed" data-i18n="localArchive.subheading">Your finished documents live in a searchable local archive on your device — find, retrieve, and re-print any client document instantly, without digging through Windows folders.</p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-      <div class="reveal reveal-delay-1 card-hover bg-surface/40 border border-white/5 rounded-2xl p-7">
-        <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-5"><i data-lucide="search" class="w-5 h-5 text-green-400"></i></div>
-        <h3 class="font-display text-lg font-medium mb-3" data-i18n="localArchive.feature1.title">Search in seconds</h3>
-        <p class="text-sm text-muted leading-relaxed" data-i18n="localArchive.feature1.text">Find any past document by client name, number, or keyword — without scrolling through folders.</p>
-      </div>
-      <div class="reveal reveal-delay-2 card-hover bg-surface/40 border border-white/5 rounded-2xl p-7">
-        <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-5"><i data-lucide="rotate-ccw" class="w-5 h-5 text-green-400"></i></div>
-        <h3 class="font-display text-lg font-medium mb-3" data-i18n="localArchive.feature2.title">Retrieve & re-print anytime</h3>
-        <p class="text-sm text-muted leading-relaxed" data-i18n="localArchive.feature2.text">Reopen and re-print a client's certificate or request with one click — no need to rebuild it.</p>
-      </div>
-      <div class="reveal reveal-delay-3 card-hover bg-surface/40 border border-white/5 rounded-2xl p-7">
-        <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center mb-5"><i data-lucide="tag" class="w-5 h-5 text-green-400"></i></div>
-        <h3 class="font-display text-lg font-medium mb-3" data-i18n="localArchive.feature3.title">Tag & organize</h3>
-        <p class="text-sm text-muted leading-relaxed" data-i18n="localArchive.feature3.text">Tag documents by client or type, add notes, and keep your archive ready to print at any moment.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-
 <!-- PDF TOOLS -->
 <section class="relative px-6 py-24">
   <div class="max-w-5xl mx-auto">
-    <div class="reveal text-center mb-14">
+    <div class="text-center mb-14">
       <p class="text-xs text-secondary font-mono uppercase tracking-widest mb-4" data-i18n="pdfTools.badge">PDF Toolbox</p>
       <h2 class="font-display font-medium text-3xl sm:text-4xl tracking-tight mb-4" data-i18n="pdfTools.heading">
         30 PDF Tools. All Offline.
@@ -921,31 +645,31 @@ tailwind.config = {
     <div class="relative overflow-hidden">
       <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 md:gap-4">
         <!-- Row 1 — 5 tools fully visible -->
-        <div class="card-hover bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
+        <div class=" bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
           <div class="tool-icon-wrap bg-accent/10 mx-auto mb-2.5 md:mb-3 group-hover:bg-accent/20 transition-colors">
             <i data-lucide="merge" class="w-4 md:w-5 h-4 md:h-5 text-accent-light"></i>
           </div>
           <span class="text-[11px] md:text-xs font-medium" data-i18n="pdfTools.tool.merge">Merge</span>
         </div>
-        <div class="card-hover bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
+        <div class=" bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
           <div class="tool-icon-wrap bg-accent/10 mx-auto mb-2.5 md:mb-3 group-hover:bg-accent/20 transition-colors">
             <i data-lucide="scissors" class="w-4 md:w-5 h-4 md:h-5 text-accent-light"></i>
           </div>
           <span class="text-[11px] md:text-xs font-medium" data-i18n="pdfTools.tool.split">Split</span>
         </div>
-        <div class="card-hover bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
+        <div class=" bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
           <div class="tool-icon-wrap bg-accent/10 mx-auto mb-2.5 md:mb-3 group-hover:bg-accent/20 transition-colors">
             <i data-lucide="file-text" class="w-4 md:w-5 h-4 md:h-5 text-accent-light"></i>
           </div>
           <span class="text-[11px] md:text-xs font-medium" data-i18n="pdfTools.tool.pdfToWord">PDF→Word</span>
         </div>
-        <div class="card-hover bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
+        <div class=" bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
           <div class="tool-icon-wrap bg-accent/10 mx-auto mb-2.5 md:mb-3 group-hover:bg-accent/20 transition-colors">
             <i data-lucide="file" class="w-4 md:w-5 h-4 md:h-5 text-accent-light"></i>
           </div>
           <span class="text-[11px] md:text-xs font-medium" data-i18n="pdfTools.tool.wordToPdf">Word→PDF</span>
         </div>
-        <div class="card-hover bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
+        <div class=" bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
           <div class="tool-icon-wrap bg-accent/10 mx-auto mb-2.5 md:mb-3 group-hover:bg-accent/20 transition-colors">
             <i data-lucide="minimize-2" class="w-4 md:w-5 h-4 md:h-5 text-accent-light"></i>
           </div>
@@ -953,31 +677,31 @@ tailwind.config = {
         </div>
 
         <!-- Row 2 — 5 tools fully visible -->
-        <div class="card-hover bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
+        <div class=" bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
           <div class="tool-icon-wrap bg-accent/10 mx-auto mb-2.5 md:mb-3 group-hover:bg-accent/20 transition-colors">
             <i data-lucide="pen-tool" class="w-4 md:w-5 h-4 md:h-5 text-accent-light"></i>
           </div>
           <span class="text-[11px] md:text-xs font-medium" data-i18n="pdfTools.tool.edit">Edit</span>
         </div>
-        <div class="card-hover bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
+        <div class=" bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
           <div class="tool-icon-wrap bg-accent/10 mx-auto mb-2.5 md:mb-3 group-hover:bg-accent/20 transition-colors">
             <i data-lucide="image" class="w-4 md:w-5 h-4 md:h-5 text-accent-light"></i>
           </div>
           <span class="text-[11px] md:text-xs font-medium" data-i18n="pdfTools.tool.imageToPdf">Image→PDF</span>
         </div>
-        <div class="card-hover bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
+        <div class=" bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
           <div class="tool-icon-wrap bg-accent/10 mx-auto mb-2.5 md:mb-3 group-hover:bg-accent/20 transition-colors">
             <i data-lucide="file-image" class="w-4 md:w-5 h-4 md:h-5 text-accent-light"></i>
           </div>
           <span class="text-[11px] md:text-xs font-medium" data-i18n="pdfTools.tool.pdfToImage">PDF→Image</span>
         </div>
-        <div class="card-hover bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
+        <div class=" bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
           <div class="tool-icon-wrap bg-accent/10 mx-auto mb-2.5 md:mb-3 group-hover:bg-accent/20 transition-colors">
             <i data-lucide="scan-text" class="w-4 md:w-5 h-4 md:h-5 text-accent-light"></i>
           </div>
           <span class="text-[11px] md:text-xs font-medium" data-i18n="pdfTools.tool.ocr">OCR</span>
         </div>
-        <div class="card-hover bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
+        <div class=" bg-surface/30 border border-white/5 rounded-xl p-4 md:p-5 text-center group">
           <div class="tool-icon-wrap bg-accent/10 mx-auto mb-2.5 md:mb-3 group-hover:bg-accent/20 transition-colors">
             <i data-lucide="signature" class="w-4 md:w-5 h-4 md:h-5 text-accent-light"></i>
           </div>
@@ -1027,114 +751,9 @@ tailwind.config = {
 </section>
 
 
-<!-- PRIVACY SECTION (hidden) start -->
-<!--
-<section id="privacy" class="relative px-6 py-24">
-  <div class="max-w-5xl mx-auto">
-    <div class="reveal grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-      <div>
-        <p class="text-xs text-secondary font-mono uppercase tracking-widest mb-4" data-i18n="privacy.badge">Privacy & Security</p>
-        <h2 class="font-display font-medium text-3xl sm:text-4xl tracking-tight mb-6">
-          <span data-i18n="privacy.heading1">Your documents.</span><br>
-          <span class="gradient-text" data-i18n="privacy.heading2">Your device. Period.</span>
-        </h2>
-        <div class="space-y-5">
-          <div class="flex gap-4">
-            <div class="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-              <i data-lucide="wifi-off" class="w-4 h-4 text-accent-light"></i>
-            </div>
-            <div>
-              <h4 class="text-sm font-medium mb-1" data-i18n="privacy.feature1.title">Zero network requests</h4>
-              <p class="text-xs text-muted leading-relaxed" data-i18n="privacy.feature1.text">Everything runs locally in your browser. No servers, no APIs, no telemetry. Disconnect from the internet entirely — it still works.</p>
-            </div>
-          </div>
-          <div class="flex gap-4">
-            <div class="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-              <i data-lucide="hard-drive" class="w-4 h-4 text-accent-light"></i>
-            </div>
-            <div>
-              <h4 class="text-sm font-medium mb-1" data-i18n="privacy.feature2.title">Local storage only</h4>
-              <p class="text-xs text-muted leading-relaxed" data-i18n="privacy.feature2.text">All data stored in IndexedDB on your machine. No cloud sync, no third-party storage. You control the backup — encrypted export files.</p>
-            </div>
-          </div>
-          <div class="flex gap-4">
-            <div class="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-              <i data-lucide="user-check" class="w-4 h-4 text-accent-light"></i>
-            </div>
-            <div>
-              <h4 class="text-sm font-medium mb-1" data-i18n="privacy.feature3.title">No account required</h4>
-              <p class="text-xs text-muted leading-relaxed" data-i18n="privacy.feature3.text">No sign-up, no email, no phone number. Download, open, use. Your administrative documents contain national IDs and private data — they should never need an account on someone else's server.</p>
-            </div>
-          </div>
-          <div class="flex gap-4">
-            <div class="w-8 h-8 rounded-lg bg-accent/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-              <i data-lucide="lock" class="w-4 h-4 text-accent-light"></i>
-            </div>
-            <div>
-              <h4 class="text-sm font-medium mb-1" data-i18n="privacy.feature4.title">PDF encryption built-in</h4>
-              <p class="text-xs text-muted leading-relaxed" data-i18n="privacy.feature4.text">Password-protect exported PDFs with user and owner passwords. Control print, copy, and modification permissions.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="reveal reveal-delay-2 relative">
-        <div class="template-mockup p-6" style="animation: float 6s ease-in-out infinite;">
-          <div class="flex items-center gap-2 mb-5">
-            <div class="w-3 h-3 rounded-full bg-red-500/40"></div>
-            <div class="w-3 h-3 rounded-full bg-amber-500/40"></div>
-            <div class="w-3 h-3 rounded-full bg-green-500/40"></div>
-            <span class="text-[10px] text-muted ml-2 font-mono" data-i18n="privacy.mockup.title">maktabatypro — offline</span>
-          </div>
-          <div class="space-y-3">
-            <div class="flex items-center gap-2 text-[11px] text-muted">
-              <i data-lucide="shield-check" class="w-3.5 h-3.5 text-accent-light"></i>
-              <span data-i18n="privacy.mockup.row1.label">No outgoing connections</span>
-              <span class="ml-auto text-accent-light font-medium" data-i18n="privacy.mockup.row1.status">Secure</span>
-            </div>
-            <div class="h-px bg-border/40"></div>
-            <div class="flex items-center gap-2 text-[11px] text-muted">
-              <i data-lucide="database" class="w-3.5 h-3.5 text-accent-light"></i>
-              <span data-i18n="privacy.mockup.row2.label">Storage: Local IndexedDB</span>
-              <span class="ml-auto text-accent-light font-medium" data-i18n="privacy.mockup.row2.status">Local</span>
-            </div>
-            <div class="h-px bg-border/40"></div>
-            <div class="flex items-center gap-2 text-[11px] text-muted">
-              <i data-lucide="cloud-off" class="w-3.5 h-3.5 text-accent-light"></i>
-              <span data-i18n="privacy.mockup.row3.label">Cloud sync</span>
-              <span class="ml-auto text-accent-light font-medium" data-i18n="privacy.mockup.row3.status">Disabled</span>
-            </div>
-            <div class="h-px bg-border/40"></div>
-            <div class="flex items-center gap-2 text-[11px] text-muted">
-              <i data-lucide="fingerprint" class="w-3.5 h-3.5 text-accent-light"></i>
-              <span data-i18n="privacy.mockup.row4.label">Telemetry / Analytics</span>
-              <span class="ml-auto text-accent-light font-medium" data-i18n="privacy.mockup.row4.status">None</span>
-            </div>
-            <div class="h-px bg-border/40"></div>
-            <div class="flex items-center gap-2 text-[11px] text-muted">
-              <i data-lucide="key" class="w-3.5 h-3.5 text-accent-light"></i>
-              <span data-i18n="privacy.mockup.row5.label">Account required</span>
-              <span class="ml-auto text-accent-light font-medium" data-i18n="privacy.mockup.row5.status">No</span>
-            </div>
-            <div class="h-px bg-border/40"></div>
-            <div class="flex items-center gap-2 text-[11px] text-muted">
-              <i data-lucide="wifi" class="w-3.5 h-3.5 text-accent-light"></i>
-              <span data-i18n="privacy.mockup.row6.label">Internet needed</span>
-              <span class="ml-auto text-accent-light font-medium" data-i18n="privacy.mockup.row6.status">No</span>
-            </div>
-          </div>
-        </div>
-        <div class="absolute -inset-4 bg-accent/5 rounded-3xl blur-2xl -z-10"></div>
-      </div>
-    </div>
-  </div>
-</section>
--->
-<!-- PRIVACY SECTION (hidden) end -->
-
 <!-- PLATFORM -->
 <section class="relative px-6 py-20">
-  <div class="max-w-3xl mx-auto reveal">
+  <div class="max-w-3xl mx-auto ">
     <div class="bg-surface/30 border border-white/5 rounded-2xl p-8 sm:p-10 flex flex-col sm:flex-row items-center gap-8">
       <div class="flex items-center gap-3">
         <i data-lucide="monitor" class="w-6 h-6 text-muted"></i>
@@ -1154,7 +773,7 @@ tailwind.config = {
   <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-accent/5 rounded-full blur-[150px]"></div>
 
   <div class="relative max-w-5xl mx-auto">
-    <div class="reveal text-center mb-14">
+    <div class="text-center mb-14">
       <p class="text-xs text-accent font-mono uppercase tracking-widest mb-4" data-i18n="pricing.badge">Pricing</p>
       <h2 class="font-display font-medium text-3xl sm:text-4xl tracking-tight mb-4" data-i18n="pricing.heading">
         Simple. Transparent.
@@ -1164,7 +783,7 @@ tailwind.config = {
 
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
       <!-- Trial -->
-      <div class="reveal reveal-delay-1 card-hover bg-surface/30 border border-white/5 rounded-2xl p-8 flex flex-col">
+      <div class="bg-surface/30 border border-white/5 rounded-2xl p-8 flex flex-col">
         <div class="mb-6">
           <h3 class="font-display text-lg font-medium mb-1" data-i18n="pricing.trial.name">Trial</h3>
           <p class="text-xs text-muted" data-i18n="pricing.trial.description">Try before you commit</p>
@@ -1211,7 +830,7 @@ tailwind.config = {
       </div>
 
       <!-- Standard -->
-      <div class="reveal reveal-delay-2 pricing-popular bg-surface/50 border border-accent/30 rounded-2xl p-8 flex flex-col relative">
+      <div class="pricing-popular bg-surface/50 border border-accent/30 rounded-2xl p-8 flex flex-col relative">
         <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-accent to-orange-600 text-white text-[10px] font-semibold uppercase tracking-wider px-4 py-1 rounded-full" data-i18n="pricing.standard.badge">Most Popular</div>
         <div class="mb-6">
           <h3 class="font-display text-lg font-medium mb-1" data-i18n="pricing.standard.name">Standard</h3>
@@ -1269,7 +888,7 @@ tailwind.config = {
       </div>
 
       <!-- Multi -->
-      <div class="reveal reveal-delay-3 card-hover bg-surface/30 border border-white/5 rounded-2xl p-8 flex flex-col">
+      <div class="bg-surface/30 border border-white/5 rounded-2xl p-8 flex flex-col">
         <div class="mb-6">
           <h3 class="font-display text-lg font-medium mb-1" data-i18n="pricing.multi.name">Multi</h3>
           <p class="text-xs text-muted" data-i18n="pricing.multi.description">For offices & teams</p>
@@ -1322,7 +941,7 @@ tailwind.config = {
     </div>
 
     <!-- Enterprise -->
-    <div class="reveal mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 bg-surface/30 border border-white/5 rounded-2xl px-6 py-5">
+    <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 bg-surface/30 border border-white/5 rounded-2xl px-6 py-5">
       <div class="flex items-center gap-4">
         <div class="w-10 h-10 rounded-lg bg-amber-500/10 flex items-center justify-center flex-shrink-0">
           <i data-lucide="building-2" class="w-5 h-5 text-amber-400"></i>
@@ -1335,7 +954,7 @@ tailwind.config = {
       <a href="#" class="get-started-btn btn-ghost text-xs font-medium px-5 py-2.5 rounded-full text-muted whitespace-nowrap" data-i18n="pricing.enterprise.button">Contact Us</a>
     </div>
 
-    <p class="reveal text-center text-xs text-dim mt-8" data-i18n="pricing.footer">One-time payment. No subscriptions. No hidden fees. Standard & Multi licenses are valid forever.</p>
+    <p class="text-center text-xs text-dim mt-8" data-i18n="pricing.footer">One-time payment. No subscriptions. No hidden fees. Standard & Multi licenses are valid forever.</p>
   </div>
 </section>
 
@@ -1344,13 +963,13 @@ tailwind.config = {
 <section id="tutorials" class="relative px-6 py-24 overflow-hidden">
   <div class="absolute inset-0 grid-pattern opacity-60"></div>
   <div class="relative max-w-6xl mx-auto">
-    <div class="reveal text-center mb-12">
+    <div class="text-center mb-12">
       <p class="text-xs text-secondary font-mono uppercase tracking-widest mb-4" data-i18n="tutorials.badge">Tutorials</p>
       <h2 class="font-display font-medium text-3xl sm:text-4xl md:text-5xl tracking-tight mb-4" data-i18n="tutorials.heading">شاهد طريقة العمل</h2>
       <p class="text-muted text-base sm:text-lg max-w-3xl mx-auto leading-relaxed" data-i18n="tutorials.subheading">ابدأ بالشرح العملي، ثم شاهد الفيديوهات الأخرى لتتعرف على الأدوات الحالية والتحديثات التي نضيفها إلى MaktabatyPro.</p>
     </div>
 
-    <div class="reveal grid grid-cols-1 lg:grid-cols-[1.35fr_0.65fr] gap-6 items-stretch">
+    <div class="grid grid-cols-1 lg:grid-cols-[1.35fr_0.65fr] gap-6 items-stretch">
       <div class="rounded-2xl border border-white/10 bg-surface/50 overflow-hidden shadow-2xl">
         <div class="aspect-video bg-black">
           <iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/a4loFFDua7o?rel=0&modestbranding=1" title="MaktabatyPro tutorial video 2 — template examples" data-i18n-title="tutorials.iframeTitle" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -1372,7 +991,7 @@ tailwind.config = {
       </div>
     </div>
 
-    <div class="reveal mt-12 rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
+    <div class="mt-12 rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
       <div class="flex items-start gap-3 mb-7">
         <span class="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center shrink-0"><i data-lucide="library" class="w-5 h-5 text-accent-light"></i></span>
         <div>
@@ -1407,7 +1026,7 @@ tailwind.config = {
   <div class="absolute inset-0 grid-pattern opacity-50"></div>
   <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[300px] bg-accent/8 rounded-full blur-[130px] pointer-events-none"></div>
   <div class="relative max-w-5xl mx-auto">
-    <div class="reveal rounded-2xl border border-white/10 bg-gradient-to-br from-accent/10 via-white/[0.03] to-secondary/10 p-8 sm:p-12 text-center card-hover">
+    <div class="rounded-2xl border border-white/10 bg-gradient-to-br from-accent/10 via-white/[0.03] to-secondary/10 p-8 sm:p-12 text-center">
       <span class="w-14 h-14 rounded-2xl bg-accent/10 flex items-center justify-center mx-auto mb-6"><i data-lucide="book-open" class="w-7 h-7 text-accent-light"></i></span>
       <p class="text-xs text-accent font-mono uppercase tracking-widest mb-4" data-i18n="docs.badge">Guides</p>
       <h2 class="font-display font-medium text-3xl sm:text-4xl md:text-5xl tracking-tight mb-5" data-i18n="docs.bandHeading">
@@ -1433,14 +1052,14 @@ tailwind.config = {
 <!-- FAQ -->
 <section id="faq" class="relative px-6 py-24">
   <div class="max-w-3xl mx-auto">
-    <div class="reveal text-center mb-12">
+    <div class="text-center mb-12">
       <p class="text-xs text-accent font-mono uppercase tracking-widest mb-4" data-i18n="faq.badge">FAQ</p>
       <h2 class="font-display font-medium text-3xl sm:text-4xl tracking-tight" data-i18n="faq.heading">
         Questions, answered
       </h2>
     </div>
 
-    <div class="reveal space-y-3" id="faqList">
+    <div class="space-y-3" id="faqList">
       <div class="faq-item bg-surface/30 border border-white/5 rounded-xl overflow-hidden">
         <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 text-left px-6 py-5" aria-expanded="false">
           <span class="text-sm font-medium text-white" data-i18n="faq.q1.question">Is my data really never sent anywhere?</span>
@@ -1486,7 +1105,7 @@ tailwind.config = {
           <i data-lucide="plus" class="faq-icon w-4 h-4 text-accent-light flex-shrink-0 transition-transform"></i>
         </button>
         <div class="faq-panel px-6 overflow-hidden" style="max-height:0;">
-          <p class="text-sm text-muted leading-relaxed pb-5" data-i18n="faq.q6.answer">Arabic, French, Spanish and English, fully translated including right-to-left layout for Arabic. Switch languages anytime from the footer, even offline. and we will add more.</p>
+          <p class="text-sm text-muted leading-relaxed pb-5" data-i18n="faq.q6.answer">Arabic, French and English, including full right-to-left layout for Arabic. You can switch at any time, even offline.</p>
         </div>
       </div>
     </div>
@@ -1701,7 +1320,7 @@ tailwind.config = {
           <h4 class="text-sm font-medium text-white" data-i18n="installGuide.step1.title">Windows says "Unknown publisher"?</h4>
         </div>
         <img src="assets/pop%20install%201.webp" alt="Unknown publisher — click More info then Run anyway" loading="lazy" class="w-full rounded-xl border border-white/10 bg-black/20">
-        <p class="text-xs text-muted leading-relaxed mt-2.5" data-i18n="installGuide.step1.text">Click <strong class="text-white">More info</strong>, then <strong class="text-white">Run anyway</strong>. The app is signed by us — SmartScreen just hasn't seen it before.</p>
+        <p class="text-xs text-muted leading-relaxed mt-2.5" data-i18n="installGuide.step1.text">Click <strong>More info</strong>, then <strong>Run anyway</strong>. Windows SmartScreen shows this for apps it does not recognise yet.</p>
       </div>
 
       <div>
@@ -1734,7 +1353,7 @@ tailwind.config = {
   <div class="absolute inset-0 grid-pattern"></div>
   <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[300px] bg-accent/8 rounded-full blur-[120px]"></div>
 
-  <div class="relative max-w-2xl mx-auto text-center reveal">
+  <div class="relative max-w-2xl mx-auto text-center ">
     <h2 class="font-display font-medium text-3xl sm:text-4xl md:text-5xl tracking-tight mb-6">
       <span data-i18n="cta.heading1">Stop uploading your documents</span><br>
       <span class="gradient-text" data-i18n="cta.heading2">to strangers' servers.</span>
@@ -1755,7 +1374,7 @@ tailwind.config = {
 <footer class="border-t border-white/5 px-6 py-10">
   <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 mb-6">
     <div class="flex items-center gap-2">
-      <img src="assets/icon.webp" alt="M" class="w-6 h-6 rounded-md object-contain">
+      <img src="assets/icon.webp" alt="" class="w-6 h-6 rounded-md object-contain">
       <span class="font-display text-sm font-medium" data-i18n="footer.brand">MaktabatyPro</span>
     </div>
     <p class="text-xs text-dim" data-i18n="footer.tagline">Made in Morocco · 100% Offline · Your data stays yours</p>
@@ -1778,8 +1397,8 @@ tailwind.config = {
   </div>
 </footer>
 
-<script src="lang/all.js?v=20261011-pick"></script>
-<script src="js/app.js?v=20261011-pick"></script>
+<script src="lang/all.js?v=20261229"></script>
+<script src="js/app.js?v=20261229"></script>
 <script>
 (function () {
   // ---------- Mobile nav ----------
@@ -1926,8 +1545,8 @@ tailwind.config = {
 })();
 </script>
 <script src="demo/parts.js"></script>
-<script src="js/demo.js?v=20261011-pick"></script>
-<script src="js/ai-flow.js?v=20261011-pick"></script>
-<script src="js/site-fx.js?v=20261011-pick"></script>
+<script src="js/demo.js?v=20261229"></script>
+<script src="js/ai-flow.js?v=20261229"></script>
+<script src="js/site-fx.js?v=20261229"></script>
 </body>
 </html>
