@@ -233,10 +233,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     closeContactModal();
     refreshLatestVersion();
     downloadChooserModal.classList.remove('invisible', 'opacity-0');
+    document.body.style.overflow = 'hidden';
   }
 
   function closeDownloadChooser() {
     downloadChooserModal.classList.add('invisible', 'opacity-0');
+    document.body.style.overflow = '';
   }
 
   if (closeDownloadChooserBtn) closeDownloadChooserBtn.addEventListener('click', closeDownloadChooser);
@@ -361,10 +363,12 @@ document.addEventListener('DOMContentLoaded', async () => {
   function openContactModal(e) {
     e.preventDefault();
     contactModal.classList.remove('invisible', 'opacity-0');
+    document.body.style.overflow = 'hidden';
   }
 
   function closeContactModal() {
     contactModal.classList.add('invisible', 'opacity-0');
+    document.body.style.overflow = '';
   }
 
   document.querySelectorAll('.get-started-btn').forEach(btn => {
@@ -380,7 +384,12 @@ document.addEventListener('DOMContentLoaded', async () => {
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
       const href = this.getAttribute('href');
-      if (href === '#') { e.preventDefault(); return; }
+      if (href === '#') {
+        e.preventDefault();
+        if (this.classList.contains('download-btn') || this.classList.contains('get-started-btn')) return;
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
       const target = document.querySelector(href);
       if (target) {
         e.preventDefault();

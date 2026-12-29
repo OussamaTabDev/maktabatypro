@@ -14,3 +14,13 @@ section[id] { scroll-margin-top: 6rem; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* readable secondary text (old #52525b was too faint on navy) */
+.text-dim{color:#8d96a8}
+[dir=rtl] .lucide-arrow-right{transform:scaleX(-1)}
+.mbar{display:none}
+@media (max-width:767px){
+.mbar{display:block;position:fixed;inset:auto 0 0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#0b1322f2;transform:translateY(110%);visibility:hidden;transition:.25s}
+.mbar.on{transform:none;visibility:visible}
+.mbar button{width:100%;padding:12px;border-radius:99px;font-weight:600;font-size:14px}
+}
